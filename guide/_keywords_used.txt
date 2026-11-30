@@ -25,3 +25,4 @@
 2026-11-27	자판기 실내 실외 설치	자판기 실내 실외 설치, 어디에 두는 게 맞을까요	vending-indoor-outdoor
 2026-11-28	소형자판기	소형자판기, 좁은 자리에 놓을 때 따져볼 점 정리	small-vending-machine
 2026-11-29	부산 자판기	부산 자판기, 항구·관광지·대학가·업무지구별 설치 포인트	busan-vending-machine
+2026-11-30	자판기 전기세	자판기 전기세, 한 달에 얼마나 나오는지 계산하는 법	vending-electricity-cost
