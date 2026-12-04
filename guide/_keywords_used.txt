@@ -29,3 +29,4 @@
 2026-12-01	자판기 여러 대 운영	자판기 여러 대 운영, 한 대에서 늘리기 전에 확인할 것	vending-multiple-machines
 2026-12-02	자판기 이동 설치	자판기 이동 설치, 자리를 옮기기 전에 확인할 순서	vending-relocation
 2026-12-03	스낵자판기	스낵자판기, 과자·간식 품목 구성과 놓기 좋은 곳	snack-vending-machine
+2026-12-04	PC방 자판기	PC방 자판기, 손님 머무는 시간에 맞춰 고르는 법	pc-bang-vending-machine
