@@ -32,3 +32,4 @@
 2026-12-04	PC방 자판기	PC방 자판기, 손님 머무는 시간에 맞춰 고르는 법	pc-bang-vending-machine
 2026-12-05	자판기 청소 방법	자판기 청소 방법, 겉면부터 내부까지 순서와 주기 정리	vending-cleaning-guide
 2026-12-06	창원 자판기	창원 자판기, 산단·아파트 단지·진해 벚꽃철까지 자리별 정리	changwon-vending-machine
+2026-12-07	자판기 무게 바닥	자판기 무게 바닥, 놓기 전에 확인할 바닥 조건 정리	vending-weight-floor
