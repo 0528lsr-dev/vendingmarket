@@ -33,3 +33,4 @@
 2026-12-05	자판기 청소 방법	자판기 청소 방법, 겉면부터 내부까지 순서와 주기 정리	vending-cleaning-guide
 2026-12-06	창원 자판기	창원 자판기, 산단·아파트 단지·진해 벚꽃철까지 자리별 정리	changwon-vending-machine
 2026-12-07	자판기 무게 바닥	자판기 무게 바닥, 놓기 전에 확인할 바닥 조건 정리	vending-weight-floor
+2026-12-08	중고자판기	중고자판기, 사기 전에 꼭 확인할 점과 신품과의 차이	used-vending-machine
