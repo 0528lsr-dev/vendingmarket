@@ -39,3 +39,4 @@
 2026-12-11	자판기 창업 후회 안 하려면	자판기 창업 후회 안 하려면, 시작 전에 짚어볼 7가지	vending-startup-regret
 2026-12-12	자판기 설치 기간	자판기 설치 기간, 상담부터 영업 시작까지 단계별 흐름	vending-install-period
 2026-12-13	울산 자판기	울산 자판기, 공단 근무지부터 대학·관광지까지 놓을 자리 정리	ulsan-vending-machine
+2026-12-14	빨래방 자판기	빨래방 자판기, 기다리는 시간에 팔리는 품목과 놓을 자리	laundromat-vending-machine
