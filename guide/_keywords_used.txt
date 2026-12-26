@@ -45,3 +45,4 @@
 2026-12-17	자판기 AS 기간	자판기 AS 기간, 계약 전에 확인할 보증 범위와 접수 방법	vending-as-period
 2026-12-18	생활용품 자판기	생활용품 자판기, 급할 때 찾는 잡화를 파는 품목과 놓을 자리	daily-goods-vending-machine
 2026-12-25	자판기 도난 예방	자판기 도난 예방, 파손·털이를 줄이는 자리와 관리 습관	vending-theft-prevention
+2026-12-26	자판기 사업자등록	자판기 사업자등록, 언제 어디서 어떻게 하나요	vending-business-registration
