@@ -49,3 +49,4 @@
 2026-12-27	천안 자판기	천안 자판기, 산단·역세권·대학가 자리별로 고르는 법	cheonan-vending-machine
 2026-12-28	외국어 지원 자판기	외국어 지원 자판기, 외국인 손님이 헤매지 않는 화면 고르는 법	multilingual-vending-machine
 2026-12-29	공장 자판기	공장 자판기, 교대 근무자가 찾는 품목과 놓을 자리 정리	factory-vending-machine
+2026-12-30	자판기 재고관리	자판기 재고관리, 품절과 과잉 재고를 함께 줄이는 보충 요령	vending-inventory-management
