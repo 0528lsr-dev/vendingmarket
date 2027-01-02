@@ -52,3 +52,4 @@
 2026-12-30	자판기 재고관리	자판기 재고관리, 품절과 과잉 재고를 함께 줄이는 보충 요령	vending-inventory-management
 2026-12-31	소자본 무인창업	소자본 무인창업, 자판기로 시작하면 무엇이 다를까요	small-capital-unmanned-startup
 2027-01-01	자판기 보험	자판기 보험, 화재·파손·배상까지 가입 전에 따져볼 것	vending-insurance
+2027-01-02	커피자판기	커피자판기, 믹스커피·원두커피 방식별로 고르는 기준	coffee-vending-machine
